@@ -1,2 +1,6 @@
 Git commands
 git init -- Start new repository
+git clone <url> -- to clone the repository
+git status -- check what changes
+git add <file> -- stages the changes
+git add . -- to stages tha all changes
